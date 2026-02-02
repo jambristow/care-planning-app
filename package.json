@@ -1,0 +1,21 @@
+{
+  "name": "care-planning-app",
+  "version": "1.0.0",
+  "description": "A gentle, user-friendly app for creating advanced directives and living wills",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "care-planning",
+    "advanced-directive",
+    "living-will",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
